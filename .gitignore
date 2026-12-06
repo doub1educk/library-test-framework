@@ -9,4 +9,5 @@ ajcore.*.txt
 radar-summary.md
 radar-comment.md
 
-CLAUDE.md
+.mcp.json
+.claude/
